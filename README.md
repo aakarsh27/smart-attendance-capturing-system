@@ -1,1 +1,1 @@
-# smart-attendance-capturing-system
+# smart-attendance-capturing-syste
